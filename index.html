@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Parthu 🎂</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  font-family: 'Comic Sans MS', cursive;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fad0c4, #ffdde1);
+  overflow: hidden;
+}
+
+/* Glitter */
+.glitter {
+  position: fixed;
+  top: 0;
+  width: 10px;
+  height: 10px;
+  background: gold;
+  animation: fall linear infinite;
+  opacity: 0.8;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(100vh);
+  }
+}
+
+/* Title */
+h1 {
+  margin-top: 80px;
+  font-size: 50px;
+  color: white;
+  text-shadow: 2px 2px 8px hotpink;
+}
+
+/* Cupcake */
+.cupcake {
+  font-size: 70px;
+  margin-top: 20px;
+}
+
+/* Button */
+button {
+  margin-top: 40px;
+  padding: 15px 40px;
+  font-size: 20px;
+  background: hotpink;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 8px #c2185b;
+  transition: 0.2s;
+}
+
+button:active {
+  box-shadow: 0 4px #c2185b;
+  transform: translateY(4px);
+}
+
+/* Message Box */
+#message {
+  display: none;
+  margin: 40px auto;
+  width: 70%;
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  font-size: 18px;
+  color: #333;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+</style>
+</head>
+
+<body>
+
+<h1>Happy Birthday Parthu 🎂</h1>
+
+<div class="cupcake">🧁✨</div>
+
+<button onclick="showMessage()">Click Me 💌</button>
+
+<div id="message">
+Happy Birthday my beautiful baby… I love you to the Moon and to Saturn.  
+I’m very grateful to the universe for bringing u in my life cuz ur the greatest thing to ever happen to me…  
+Wish I was there… but we have something more important going on… and we can meet after that.  
+
+All the very best for the prelims… You’ll do amazing I know it…  
+Study hard without stressing out, YOU CAN DO IT!!!!  
+
+Happy Birthday my sweetest pie… <3  
+Love always,  
+Billu 💛
+</div>
+
+<script>
+function showMessage() {
+  document.getElementById("message").style.display = "block";
+}
+
+/* Create glitter */
+for (let i = 0; i < 50; i++) {
+  let glitter = document.createElement("div");
+  glitter.classList.add("glitter");
+  glitter.style.left = Math.random() * 100 + "vw";
+  glitter.style.animationDuration = (2 + Math.random() * 3) + "s";
+  glitter.style.background = ["gold","white","pink"][Math.floor(Math.random()*3)];
+  document.body.appendChild(glitter);
+}
+</script>
+
+</body>
+</html>
